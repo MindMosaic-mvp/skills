@@ -1,5 +1,6 @@
 {
   "name": "mindmosaic",
+  "version": "1.0.0",
   "description": "Teaches your AI to write into MindMosaic as a graph, and to turn the documents you already have into one.",
   "author": {
     "name": "MindMosaic",
