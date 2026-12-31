@@ -1,0 +1,15 @@
+{
+  "name": "mindmosaic",
+  "description": "Skills for MindMosaic, a knowledge graph controlled by humans and consumed by AI.",
+  "owner": {
+    "name": "MindMosaic",
+    "url": "https://www.mindmosaic.dev"
+  },
+  "plugins": [
+    {
+      "name": "mindmosaic",
+      "source": "./",
+      "description": "Teaches your AI to write into MindMosaic as a graph, and to turn the documents you already have into one."
+    }
+  ]
+}

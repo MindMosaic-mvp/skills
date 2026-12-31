@@ -1,0 +1,12 @@
+{
+  "name": "mindmosaic",
+  "description": "Teaches your AI to write into MindMosaic as a graph, and to turn the documents you already have into one.",
+  "author": {
+    "name": "MindMosaic",
+    "url": "https://www.mindmosaic.dev"
+  },
+  "homepage": "https://www.mindmosaic.dev/mcp",
+  "repository": "https://github.com/MindMosaic-mvp/skills",
+  "license": "MIT",
+  "keywords": ["mindmosaic", "knowledge-graph", "mcp", "import", "notion", "context"]
+}
